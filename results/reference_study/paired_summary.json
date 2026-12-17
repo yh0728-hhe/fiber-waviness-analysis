@@ -1,0 +1,86 @@
+[
+  {
+    "group_level": "field",
+    "group": "noCover_CD_s1_img2",
+    "n_paired_annotated_extents": 83,
+    "baseline_median": 0.23150105708245242,
+    "streamline_median": 0.6570881226053641,
+    "median_paired_difference": 0.40840840840840836,
+    "n_higher": 80,
+    "n_equal": 0,
+    "n_lower": 3,
+    "inferential_test_performed": false
+  },
+  {
+    "group_level": "field",
+    "group": "noCover_CD_s3_img1",
+    "n_paired_annotated_extents": 72,
+    "baseline_median": 0.19757138651751546,
+    "streamline_median": 0.5413364553314122,
+    "median_paired_difference": 0.3033051862999192,
+    "n_higher": 70,
+    "n_equal": 0,
+    "n_lower": 2,
+    "inferential_test_performed": false
+  },
+  {
+    "group_level": "field",
+    "group": "noCover_DMSO_s1_img1",
+    "n_paired_annotated_extents": 42,
+    "baseline_median": 0.23059592204573615,
+    "streamline_median": 0.6735962870639435,
+    "median_paired_difference": 0.3815379003849071,
+    "n_higher": 41,
+    "n_equal": 1,
+    "n_lower": 0,
+    "inferential_test_performed": false
+  },
+  {
+    "group_level": "field",
+    "group": "noCover_DMSO_s6_img2",
+    "n_paired_annotated_extents": 82,
+    "baseline_median": 0.2001883319779138,
+    "streamline_median": 0.570068841199049,
+    "median_paired_difference": 0.34415713875056797,
+    "n_higher": 77,
+    "n_equal": 0,
+    "n_lower": 5,
+    "inferential_test_performed": false
+  },
+  {
+    "group_level": "study_split",
+    "group": "development",
+    "n_paired_annotated_extents": 165,
+    "baseline_median": 0.22126436781609196,
+    "streamline_median": 0.6269349845201239,
+    "median_paired_difference": 0.3688760806916427,
+    "n_higher": 157,
+    "n_equal": 0,
+    "n_lower": 8,
+    "inferential_test_performed": false
+  },
+  {
+    "group_level": "study_split",
+    "group": "held_out_field",
+    "n_paired_annotated_extents": 114,
+    "baseline_median": 0.20416565098453454,
+    "streamline_median": 0.5794184981684981,
+    "median_paired_difference": 0.3457041758059844,
+    "n_higher": 111,
+    "n_equal": 1,
+    "n_lower": 2,
+    "inferential_test_performed": false
+  },
+  {
+    "group_level": "all_fields",
+    "group": "all",
+    "n_paired_annotated_extents": 279,
+    "baseline_median": 0.2121212121212121,
+    "streamline_median": 0.6118980169971672,
+    "median_paired_difference": 0.3607954545454546,
+    "n_higher": 268,
+    "n_equal": 1,
+    "n_lower": 10,
+    "inferential_test_performed": false
+  }
+]

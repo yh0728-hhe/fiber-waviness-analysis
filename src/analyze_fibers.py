@@ -112,8 +112,12 @@ def skeleton_graph(skeleton):
     return graph
 
 
-def trace_mask(mask, image_id='test'):
-    """Split skeleton at all junctions; return segments and algorithm diagnostics."""
+def trace_mask(mask, image_id='test', retain_full_points=False):
+    """Split skeleton at all junctions; optionally retain exact reference paths.
+
+    The default display points and measurements are unchanged. Full coordinates
+    add full_points (smoothed) and raw_points (ordered skeleton pixels).
+    """
     skeleton = morphology.skeletonize(mask)
     height, width = mask.shape
     graph = skeleton_graph(skeleton)
@@ -184,6 +188,9 @@ def trace_mask(mask, image_id='test'):
         metrics['points'] = [[round(x, 2), round(y, 2)] for x, y in points[::3]]
         if metrics['points'][-1] != [round(points[-1][0], 2), round(points[-1][1], 2)]:
             metrics['points'].append([round(points[-1][0], 2), round(points[-1][1], 2)])
+        if retain_full_points:
+            metrics['full_points'] = points
+            metrics['raw_points'] = xy.tolist()
         segments.append(dict(segment_id=f'{image_id}_p{len(segments)+1:04d}',
                              status=status, flags=flags, **metrics))
     counts = Counter(s['status'] for s in segments)
@@ -203,10 +210,10 @@ def trace_mask(mask, image_id='test'):
     return segments, stats
 
 
-def analyze_array(raw, image_id='test', threshold_factor=1.0):
+def analyze_array(raw, image_id='test', threshold_factor=1.0, retain_full_points=False):
     norm, ridge, threshold, scale = ridge_image(raw)
     mask = mask_from_ridge(norm, ridge, threshold, threshold_factor)
-    segments, stats = trace_mask(mask, image_id)
+    segments, stats = trace_mask(mask, image_id, retain_full_points=retain_full_points)
     stats.update(otsu_ridge_threshold=threshold, normalization_residual_scale=scale,
                  detected_signal_area_fraction=float(mask.mean()), raw_mean=float(np.mean(raw)),
                  raw_p99=float(np.percentile(raw, 99)))

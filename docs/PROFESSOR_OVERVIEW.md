@@ -2,6 +2,12 @@
 
 This project is an **exploratory prototype for measuring collagen waviness in SHG images**. It produces inspectable candidate paths and consistent numerical measurements. The paths have not been independently confirmed as complete collagen fibers, and the current results do not establish a biological difference between CD and DMSO.
 
+## December 2026 update
+
+Sparse manual references are now available for four maximum-projection fields. Automatic image-seeded tracing produced geometrically eligible proposals for 11 of 279 complete annotated extents, including 4 of 114 annotations in two new fields. Ten associations are unambiguous and come from nine distinct generated paths; every association still needs expert review. The new-field median single-path proximity coverage increased from 20.4% to 57.9%, accompanied by substantially greater proposed contour length. These are geometric candidate-coverage results, not tracing accuracy or treatment effects. See the [reference-study report](REFERENCE_STUDY_RESULTS.md).
+
+The remainder of this page describes the **original 68-slice snapshot** and its review procedure. Its counts and conclusions remain unchanged. The next validation priority is to confirm candidate identities and failure modes, using confirmed specimen metadata and a predefined expert-review protocol.
+
 ## Research question and measurement
 
 The immediate goal is to automate a measurement that otherwise requires tracing individual fibers:

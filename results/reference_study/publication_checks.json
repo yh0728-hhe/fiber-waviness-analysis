@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "publication_language": "English",
+  "date": "2026-12-17",
+  "unit_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "n_tests": 153,
+    "failures": 0,
+    "errors": 0
+  },
+  "reference_reviewer": {
+    "targeted_tests": 8,
+    "review_modes_checked": 12,
+    "javascript_syntax_checked": true,
+    "source_lookup_and_csv_logic_checked": true,
+    "geometry_and_storage_identity_preserved": true,
+    "browser_interaction_tested": false
+  },
+  "publishable_text_scan": {
+    "non_English_script_hits": 0,
+    "private_workstation_or_Drive_link_hits": 0,
+    "all_markdown_relative_links_resolve": true
+  },
+  "aggregate_totals_verified": {
+    "annotated_extents": 279,
+    "geometrically_covered_extents": 11,
+    "unambiguous_associations": 10,
+    "distinct_selected_source_paths": 9,
+    "new_field_covered_extents": 4,
+    "new_field_annotated_extents": 114
+  },
+  "frozen_generator_and_evaluator_hashes_match": true,
+  "new_field_independent_replay": {
+    "geometry_reproduced": true,
+    "inputs": "pixels and automatic fragments only",
+    "CD_proposals": 255,
+    "DMSO_proposals": 141
+  },
+  "historical_snapshot_overwritten": false,
+  "new_raw_or_full_reference_data_published": false,
+  "limitations": [
+    "Geometric candidates have not been independently confirmed by experts.",
+    "Static UI checks do not establish browser interaction correctness.",
+    "The published summary does not include the private raw inputs or full reference geometry."
+  ]
+}

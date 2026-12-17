@@ -2,6 +2,8 @@
 
 The current evidence supports the **defined numerical calculation and the internal consistency of the saved results**. It does not establish that the automated paths identify complete collagen fibers or represent the tissue without selection bias. Independent manual validation is still outstanding.
 
+The [December reference study](REFERENCE_STUDY_RESULTS.md) adds geometric comparisons with sparse expert curves on maximum projections. Its complete-extent candidates have not been independently confirmed as the same fibers. The study's unit regression suite, descriptive proximity analysis, and sparse annotation coverage do not replace expert review. The 75 assertions and slice-snapshot audit described below refer to the original saved `results/` analysis; current regression checks are recorded separately under [`results/reference_study/`](../results/reference_study/).
+
 ## What the 75 checks mean
 
 The [validation results](../results/validation/validation_results.json) contain 75 predefined software assertions:
@@ -48,7 +50,7 @@ The saved sigma-1 and sigma-3 estimates are parameter-sensitivity diagnostics, n
 
 ## What remains to be validated
 
-The current pipeline deliberately avoids reconnecting paths across detected junctions or gaps. That conservatism limits incorrect connections but also fragments real fibers and changes endpoints. Low graph coverage, brightness differences, network density, and the minimum-length rule can change which paths enter a summary. The accepted subset is therefore not established as a representative sample of the collagen network.
+The original slice pipeline deliberately avoids reconnecting paths across detected junctions or gaps. That conservatism limits incorrect connections but also fragments real fibers and changes endpoints. New experimental automatic generators separately test image-supported gap connections and image-seeded extension; they do not change the original default analysis. Low graph coverage, brightness differences, network density, and the minimum-length rule can change which paths enter a summary. The accepted subset is therefore not established as a representative sample of the collagen network.
 
 A useful next validation should:
 

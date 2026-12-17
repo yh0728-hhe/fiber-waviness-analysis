@@ -10,6 +10,9 @@ runs/
 *.tif
 *.tiff
 *.czi
+*.mat
+*.h5
+*.hdf5
 *.pdf
 .env
 .env.*

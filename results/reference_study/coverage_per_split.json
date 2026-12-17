@@ -1,0 +1,68 @@
+[
+  {
+    "study_split": "development",
+    "method": "automatic_curved_gaps",
+    "n_annotated_extents": 165,
+    "n_valid_extents": 165,
+    "median_maximum_single_path_coverage": 0.3183760683760684,
+    "mean_maximum_single_path_coverage": 0.33735003270768904,
+    "q25_maximum_single_path_coverage": 0.20972644376899693,
+    "q75_maximum_single_path_coverage": 0.43459915611814354,
+    "n_exact_path_evaluations": 167
+  },
+  {
+    "study_split": "development",
+    "method": "automatic_extent_baseline",
+    "n_annotated_extents": 165,
+    "n_valid_extents": 165,
+    "median_maximum_single_path_coverage": 0.22126436781609196,
+    "mean_maximum_single_path_coverage": 0.23150245157942395,
+    "q25_maximum_single_path_coverage": 0.15406162464985995,
+    "q75_maximum_single_path_coverage": 0.31279620853080575,
+    "n_exact_path_evaluations": 174
+  },
+  {
+    "study_split": "development",
+    "method": "automatic_streamlines",
+    "n_annotated_extents": 165,
+    "n_valid_extents": 165,
+    "median_maximum_single_path_coverage": 0.6269349845201239,
+    "mean_maximum_single_path_coverage": 0.5879124871444451,
+    "q25_maximum_single_path_coverage": 0.4174397031539889,
+    "q75_maximum_single_path_coverage": 0.7962962962962963,
+    "n_exact_path_evaluations": 199
+  },
+  {
+    "study_split": "held_out_field",
+    "method": "automatic_curved_gaps",
+    "n_annotated_extents": 114,
+    "n_valid_extents": 114,
+    "median_maximum_single_path_coverage": 0.3021099530058097,
+    "mean_maximum_single_path_coverage": 0.3390415345009598,
+    "q25_maximum_single_path_coverage": 0.21051339285714288,
+    "q75_maximum_single_path_coverage": 0.44212476638525494,
+    "n_exact_path_evaluations": 114
+  },
+  {
+    "study_split": "held_out_field",
+    "method": "automatic_extent_baseline",
+    "n_annotated_extents": 114,
+    "n_valid_extents": 114,
+    "median_maximum_single_path_coverage": 0.20416565098453454,
+    "mean_maximum_single_path_coverage": 0.2113897872418148,
+    "q25_maximum_single_path_coverage": 0.13219001047851905,
+    "q75_maximum_single_path_coverage": 0.28992628992628994,
+    "n_exact_path_evaluations": 110
+  },
+  {
+    "study_split": "held_out_field",
+    "method": "automatic_streamlines",
+    "n_annotated_extents": 114,
+    "n_valid_extents": 114,
+    "median_maximum_single_path_coverage": 0.5794184981684981,
+    "mean_maximum_single_path_coverage": 0.560172640168062,
+    "q25_maximum_single_path_coverage": 0.35001116660093423,
+    "q75_maximum_single_path_coverage": 0.7724513379622406,
+    "n_exact_path_evaluations": 140
+  }
+]

@@ -1,0 +1,231 @@
+{
+  "study": "Fully automatic proposal coverage of sparse manual annotated extents",
+  "analysis_completed_at": "2026-12-16T09:08:31.201166+00:00",
+  "publication_language": "English",
+  "n_fields": 4,
+  "n_annotated_extents": 279,
+  "development": {
+    "n_fields": 2,
+    "n_annotated_extents": 165
+  },
+  "new_fields": {
+    "n_fields": 2,
+    "n_annotated_extents": 114,
+    "holdout_level": "field",
+    "specimen_independence_confirmed": false
+  },
+  "manual_endpoints_used_for_generation": false,
+  "reference_curves_used_for_generation": false,
+  "no_union_of_fragments": true,
+  "prediction_crop_is_evaluation_only": true,
+  "human_confirmed_pairs": 0,
+  "evaluation_parameters": {
+    "distance_tolerance_px": 5.0,
+    "endpoint_tolerance_px": 10.0
+  },
+  "minimum_annotated_extent_px": 40.0,
+  "streamline_parameters": {
+    "seed_tile_px": 64,
+    "maximum_seeds": 256,
+    "minimum_seed_length_px": 40.0,
+    "minimum_seed_mean_support": 0.35,
+    "seed_tangent_window_px": 8.0,
+    "step_length_px": 2.0,
+    "lookahead_distances_px": [
+      2.0,
+      4.0,
+      6.0
+    ],
+    "turn_degrees": [
+      -30,
+      -20,
+      -10,
+      -5,
+      0,
+      5,
+      10,
+      20,
+      30
+    ],
+    "orientation_alignment_weight": 2.0,
+    "turn_cost_coefficient_px": 8.0,
+    "curvature_change_cost_coefficient_px": 4.0,
+    "coherence_threshold": 0.4,
+    "maximum_direction_length_px": 600.0,
+    "maximum_unsupported_gap_px": 12.0,
+    "gap_support_threshold": 0.1,
+    "supported_threshold": 0.2,
+    "minimum_proposal_length_px": 40.0,
+    "dedup_distance_px": 3.0,
+    "dedup_bidirectional_fraction": 0.9,
+    "ambiguity_heading_separation_degrees": 20.0,
+    "ambiguity_score_difference": 0.5,
+    "loop_bin_px": 2.0,
+    "loop_minimum_step_separation": 8,
+    "smoothing_sigma_px": 2.0
+  },
+  "curved_gap_parameters": {
+    "maximum_gap_px": 32.0,
+    "maximum_angle_degrees": 35.0,
+    "minimum_component_length_px": 10.0,
+    "source_tangent_arc_px": 10.0,
+    "route_tangent_arc_px": 4.0,
+    "route_roi_margin_px": 8,
+    "maximum_route_length_ratio": 1.5,
+    "maximum_route_length_extra_px": 4.0,
+    "minimum_supported_arc_fraction": 0.85,
+    "support_threshold": 0.2,
+    "unsupported_threshold": 0.1,
+    "maximum_unsupported_gap_px": 6.0,
+    "partner_relative_margin": 0.25,
+    "partner_absolute_margin_px": 2.0,
+    "angle_score_weight_px": 8.0,
+    "excess_length_score_weight": 0.1,
+    "maximum_routed_pairs": 20000,
+    "maximum_endpoint_count": 20000,
+    "smoothing_sigma_px": 2.0
+  },
+  "source_sha256_at_numerical_execution": {
+    "run_automatic_completeness.py": "4a2d691180d137bda50d64ff97953a7ae415398a21e3b08569c8039b86b45e5a",
+    "run_reference_validation.py": "05d9230c6ecb6e5d0baaa1de7e90eaa763bf685e58414318c27ddb88cb2c9eff",
+    "run_tracing_experiments.py": "a4ecac1fe247bb6f7557bbfceba2a96a46aea5a254327a1bf62b08250ef81d65",
+    "src/analyze_fibers.py": "ba2f5b64ea78a43945ff4cc16761ff895bbd4db421f0b79e3525909b07e4f4fb",
+    "src/audit_pipeline.py": "6cee750a1e93cc38cf4dc389fa8969b29450f4e590fa4141d2f49cbde36f64e6",
+    "src/automatic_gap_paths.py": "6c4db2ca95529548e5d51d1278675a718d97d58dc0e4da797a11d586c4d3ac3f",
+    "src/automatic_streamlines.py": "62369a87b56c3eda50d9ed2555c46c377ea2d4788562f755bcd66be78c27b20c",
+    "src/beam_tracing.py": "63e2c15a2ee2304077ba141e571a0260e7e873b7974a7140a359af742f02d898",
+    "src/build_reference_review.py": "92d846567e20711865c9ba07f142c9c609e3fa56eb9aafc1835729d2920c824c",
+    "src/build_review.py": "af6c4df2ff496d4771507959d3d272ecd4fee1643a079a5388815a9f0764dd56",
+    "src/create_summary.py": "c5c6726f6607122ae08646b4b30bbd331e9d278f004bb548cee5ede27ef7e2d3",
+    "src/directional_geodesic.py": "cbd1e2bb4ca7001e3c4edf6bc2f9cc18cd2544b2b65251d145e2390b68c7ad29",
+    "src/endpoint_tracing.py": "3082dcd285e25c3310074ed395cc2680ea055cff6668f6fb0fdf07c2a92332ba",
+    "src/extent_reference_validation.py": "1cb4b83b7963afc3ac1db1285bb02d9183f9090de4f4f94158ca24ce7d29df0e",
+    "src/image_geodesic.py": "13de41eab701557ac0cf1c0637f7cbadaf6cddd7dcb0cc80953da2e276ac82f5",
+    "src/link_segments.py": "9c7b0550fec1cb9aa6fc2a6a5039650b91d6572908fc59d80ce7fe4231df2257",
+    "src/local_reference_validation.py": "af3700da5cf5f2df1cd4684a659e402dfd0c8bdd46a5bd5f3eeb1aae34e7e13b",
+    "src/reference_io.py": "6b0c6677fc762219aefe166965bdbbc49b145b4a96d842ef2a37b8ed9f073605",
+    "src/reference_matching.py": "86787b43a88a1072a6d7f9a86f7c7eec57de82e41d6459e5ee1f3be68fbf0936",
+    "src/ridge_refinement.py": "70f5b12da67d0bacfb4cf66f9735d304bdfd005aa5052e0db6d248e9f6921d24",
+    "src/validate_pipeline.py": "ec7e233069ea17303d51ed76b580cd8a81a97edeabe86e6c2eeffda92689084c"
+  },
+  "generation_freeze_time": "2026-12-16T09:04:47.176321+00:00",
+  "frozen_source_sha256": {
+    "src/analyze_fibers.py": "ba2f5b64ea78a43945ff4cc16761ff895bbd4db421f0b79e3525909b07e4f4fb",
+    "src/automatic_gap_paths.py": "6c4db2ca95529548e5d51d1278675a718d97d58dc0e4da797a11d586c4d3ac3f",
+    "src/automatic_streamlines.py": "62369a87b56c3eda50d9ed2555c46c377ea2d4788562f755bcd66be78c27b20c",
+    "src/extent_reference_validation.py": "1cb4b83b7963afc3ac1db1285bb02d9183f9090de4f4f94158ca24ce7d29df0e"
+  },
+  "pre_scoring_correctness_corrections": [
+    {
+      "time": "2026-12-16T09:07:16.181960+00:00",
+      "file": "src/extent_reference_validation.py",
+      "previous_sha256": "b8bbc4a6c41210c09b97b479ce182648a48b5e9023cc612ca010aed01c22a91d",
+      "corrected_sha256": "1cb4b83b7963afc3ac1db1285bb02d9183f9090de4f4f94158ca24ce7d29df0e",
+      "reason": "Synthetic counterexample: dense repeated endpoint visits require totalarc-range ambiguity detection. Fixed before automatic-proposal scoring; no algorithm or matching tolerances changed."
+    }
+  ],
+  "python_at_execution": "3.14.2 (v3.14.2:df793163d58, Dec  5 2025, 12:18:06) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "versions_at_execution": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-image": "0.26.0",
+    "Pillow": "13.0.0"
+  },
+  "proximity_analysis": {
+    "descriptive_post_hoc_analysis": true,
+    "generation_rerun": false,
+    "new_success_criterion": false,
+    "tolerance_px": 5.0,
+    "arc_sampling_spacing_px": 1.0,
+    "exactness": "exact maximum under fixed arc quadrature; exact point-to-polyline distances",
+    "source_sha256_at_execution": {
+      "analyze_automatic_coverage.py": "4b27bce20921db980ab2f0e1cb938d7b58d984689d2abe1e7a8a690501bd74cb",
+      "src/reference_matching.py": "86787b43a88a1072a6d7f9a86f7c7eec57de82e41d6459e5ee1f3be68fbf0936",
+      "run_reference_validation.py": "05d9230c6ecb6e5d0baaa1de7e90eaa763bf685e58414318c27ddb88cb2c9eff",
+      "requirements.txt": "d122ac4b19be9bdbed59f1d187820a09c290bc7aa6e31bc6cc4732e8b019e267"
+    }
+  },
+  "source_inputs": [
+    {
+      "image_path": {
+        "basename": "E16dm_CD_s1_img2_SHG_MaxProj.tif",
+        "sha256": "9f5e602f8b79a6206b567aa625ed1d52f128d5e87a8979b188f1cb9ddb4041e6"
+      },
+      "smooth_trace_path": {
+        "basename": "noCover_CDs1img2_smoothTrace.mat",
+        "sha256": "f4074bee0e142aa21e96feeaefbdf7288394bc2a4b41a4507460073e94fe71b2"
+      },
+      "raw_trace_path": {
+        "basename": "noCover_CDs1img2_rawTrace.mat",
+        "sha256": "95d51232cf0e363c38da3f199a67f3f3dc49c145fdedbd8cf0eb1398bc64af2d"
+      },
+      "straightness_path": {
+        "basename": "noCover_CDs1img2_straightness.mat",
+        "sha256": "f2269378890e1a9ffb9594f61c6014dd915e935b9404dbc1081e28e076204fed"
+      }
+    },
+    {
+      "image_path": {
+        "basename": "E16dm_DMSO_s6_img2_SHG_MaxProj.tif",
+        "sha256": "02d7332c9352e35c7d4484e0e1c370ba58614252171e74659b93b868f290eb97"
+      },
+      "smooth_trace_path": {
+        "basename": "noCover_DMSOs6img2_smoothTrace.mat",
+        "sha256": "c6bc198f5861ec6a739309500925da63bd96b5d27545c7d68009348aa4a99266"
+      },
+      "raw_trace_path": {
+        "basename": "noCover_DMSOs6img2_rawTrace.mat",
+        "sha256": "a06d70ee247a3c187a961ed1277b10baa0974d7d0ec0d09d0d812c15bec84f28"
+      },
+      "straightness_path": {
+        "basename": "noCover_DMSOs6img2_straightness.mat",
+        "sha256": "e25d87280a1d5ff83103645de90e3025176b8fbb794de25bee1a7d60f5017927"
+      }
+    },
+    {
+      "image_path": {
+        "basename": "E16dm_CD_s3_img1_SHG_MaxProj.tif",
+        "sha256": "a82506cc790ccc4f2314e79795d8e395dc1e1398e1f50bbc5418287b89c7e776"
+      },
+      "smooth_trace_path": {
+        "basename": "noCover_CDs3img1_smoothTrace.mat",
+        "sha256": "3d25091ede2b021c8783bc0f6e80be2d8e8a568a8614c9c838db3ac49ee32156"
+      },
+      "raw_trace_path": {
+        "basename": "noCover_CDs3img1_rawTrace.mat",
+        "sha256": "1392b9729da0fb69b86a655863c20118b3405b1eb25dac2d8b4bd33ccd9ecd08"
+      },
+      "straightness_path": {
+        "basename": "noCover_CDs3img1_straightness.mat",
+        "sha256": "ee23f5a0afc6d8a8a9c2356c13876f1282631288ca2f21a6c3ec456014472c7f"
+      }
+    },
+    {
+      "image_path": {
+        "basename": "E16dm_DMSO_s1_img1_SHG_MaxProj.tif",
+        "sha256": "679d9fd4ffb0c371cba2ba46648a40f8f77448cabeeb3fb0225f29031a459b4d"
+      },
+      "smooth_trace_path": {
+        "basename": "noCover_DMSOs1img1_smoothTrace.mat",
+        "sha256": "bc3126c20cc4d77c630bc9bcf42bb8a11ab82916ef5c243f1efe95eb8549a827"
+      },
+      "raw_trace_path": {
+        "basename": "noCover_DMSOs1img1_rawTrace.mat",
+        "sha256": "991cb909c05edeebf13d902fc22f78bbe2ce15d7b04c08459742228789936db1"
+      },
+      "straightness_path": {
+        "basename": "noCover_DMSOs1img1_straightness.mat",
+        "sha256": "30d77d47d1f6bbbd7809f3436938c14a8e8d482f7ee78da1994d417aa4c3cedd"
+      }
+    }
+  ],
+  "public_scope": "Code, documentation, aggregate summaries, and a chart; no new raw images, MAT files, full reference geometry, or private review export.",
+  "limitations": [
+    "All geometric associations require expert identity review.",
+    "Proximity coverage does not estimate tracing accuracy or image-wide precision.",
+    "Proposed contour length differs between methods.",
+    "Fields and annotations are not confirmed independent biological replicates.",
+    "No treatment-effect inference.",
+    "Historical numerical source hashes differ from later English report/UI presentation versions."
+  ]
+}

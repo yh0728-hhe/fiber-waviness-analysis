@@ -2,6 +2,8 @@
 
 This project contains an exploratory analysis of user-supplied microscopy images. It is a software and tracing-quality prototype. Its saved results are not expert-validated measurements of complete collagen fibers and do not establish a CD-versus-DMSO biological effect.
 
+The sections below describe the original 68-slice archive and saved snapshot. A later sparse-reference study uses four separately supplied maximum-projection TIFFs and their MATLAB annotation files. The public update includes its source code, English documentation, and aggregate numeric summaries under `results/reference_study/`; it does not redistribute those raw TIFF/MAT files, full reference coordinates, private review exports, or correspondence. The [reference-study report](REFERENCE_STUDY_RESULTS.md) identifies its field-level scope and limits. Raw inputs and historical execution snapshots remain with the data holder.
+
 ## Original input
 
 The input was supplied as:

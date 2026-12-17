@@ -4,6 +4,26 @@ An exploratory image-analysis prototype for quantifying collagen fiber waviness 
 
 **Current status: numerical consistency checked; biological fiber tracing not yet validated.** The saved results describe selected two-dimensional candidate segments. They do not establish a CD-versus-DMSO biological difference.
 
+## Latest progress: fully automatic tracing
+
+The [December 2026 reference-study report](docs/REFERENCE_STUDY_RESULTS.md) compares three automatic methods on **four maximum-projection fields with 279 sparse manual annotations**. Image-seeded bidirectional tracing uses image pixels and prior automatic fragments; it receives no manual endpoints or reference curves.
+
+| Complete annotated-extent candidates | Original fragments | Automatic streamlines |
+|---|---:|---:|
+| Two development fields, 165 annotations | 0 | 7 (6 unambiguous) |
+| Two new fields, 114 annotations | 0 | 4 (4 unambiguous) |
+| All four fields, 279 annotations | 0 | 11 (10 unambiguous) |
+
+The 10 unambiguous associations come from **9 distinct generated paths**, because one path covers two selected annotation extents. All candidates remain pending expert review. They are not counts of confirmed biological fibers.
+
+In the new fields, median maximum **single-path proximity coverage** increased from **20.4% to 57.9%** within 5 pixels. This descriptive measure does not establish fiber identity or tracing accuracy. Across all four fields, total proposed contour length increased **6.91-fold** despite fewer proposals, and strict complete-extent coverage remains low. [Read the criteria, negative results, and limitations](docs/REFERENCE_STUDY_RESULTS.md).
+
+- [Automatic completeness workflow](docs/AUTOMATIC_COMPLETENESS.md) and [aggregate reference-study results](results/reference_study/).
+- [Sparse MATLAB reference import](docs/MANUAL_REFERENCE.md), [local-segment measurement benchmark](docs/LOCAL_SEGMENT_VALIDATION.md), and [separate endpoint-assisted experiments](docs/TRACING_EXPERIMENTS.md).
+- All new review-interface text and generated reports are in English. Generate a private offline review using the supplied workflow; raw reference TIFF/MAT files and full reference-study review exports are not included in this public update.
+
+The **68-slice results and reviewer below are the original snapshot**. They are separate from the maximum-projection study and have not been overwritten or reinterpreted as validated fibers.
+
 ## Start here
 
 1. Read the [professor overview](docs/PROFESSOR_OVERVIEW.md) for the research question, current findings, and requested reference data.
@@ -42,7 +62,7 @@ The image previews are contrast enhanced for display. The measured coordinates u
 
 ## Run locally
 
-Use **Python 3.12 or newer**. The recorded environment used Python 3.12.14. No NVIDIA GPU is required for this image-analysis pipeline.
+Use **Python 3.12 or newer**. The original snapshot used Python 3.12.14; the reference experiments used Python 3.14.2 with the pinned dependencies in `requirements.txt`. No NVIDIA GPU is required for this image-analysis pipeline.
 
 ```bash
 python3 -m venv .venv
@@ -62,9 +82,25 @@ python src/audit_pipeline.py --base results --source-dir src
 
 The unpacker verifies SHA-256 values and refuses to overwrite a different existing file.
 
+Run the unit regression suite with:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The reference-study update passed 152 unit tests before the English publication edits; the [publication checks](results/reference_study/publication_checks.json) record the checks for the published version. These software checks are separate from the original 75 numerical/synthetic assertions and do not establish biological tracing accuracy.
+
 ## Next validation step
 
 Compare a prespecified set of traces with knowledgeable annotators using the same fibers and endpoints. Record missed detections, false detections, splits, merges, waviness error, and review time. Confirm specimen IDs, pixel calibration, coverslip conditions, and biological independence before making treatment comparisons.
+
+For the supplied sparse MATLAB annotations on maximum-projection TIFFs, use the [manual-reference import and review workflow](docs/MANUAL_REFERENCE.md). It creates explicit pairings, expert-curve overlays, same-image automatic tracing, full-coordinate diagnostics, and an offline human-review page. Candidate associations still require human confirmation; this tooling does not change the validation status of the saved `results/` snapshot.
+
+The [tracing development experiments](docs/TRACING_EXPERIMENTS.md) separately test image-only fragment reconnection and endpoint-assisted routing against that baseline. Supplied-endpoint results are explicitly semiautomatic and are not automatic-detection accuracy estimates.
+
+The [local segment reference benchmark](docs/LOCAL_SEGMENT_VALIDATION.md) evaluates the prototype's actual segment measurements on corresponding expert spans. Expert cropping occurs only during evaluation; automatic coordinates remain unchanged. Local agreement and full-fiber reconstruction are reported separately.
+
+The [fully automatic completeness experiment](docs/AUTOMATIC_COMPLETENESS.md) generates image-seeded bidirectional paths and curved gap connections without manual endpoints. It separately evaluates complete annotated extents on development fields and two new fields, retaining original proposals before any reference-based evaluation.
 
 ## Data provenance and sharing
 
